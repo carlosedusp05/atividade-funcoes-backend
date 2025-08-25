@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: grid;
+    place-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 50px;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    width: 800px;
+}
+
+.botoes{
+    display: flex;
+    width: 800px;
+    justify-content: space-between;
+}
+
+button{
+    width: 175px;
+    height: 75px;
+    border-radius: 12px;
+    box-shadow: 5px 5px 10px black;
+    font-size: medium;
+}
